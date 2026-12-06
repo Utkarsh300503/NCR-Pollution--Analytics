@@ -5,7 +5,7 @@ import requests
 import pandas as pd
 
 from dotenv import load_dotenv
-from datetime import datetime, timedelta, timezone
+
 
 
 # --------------------------------------------------
@@ -87,10 +87,8 @@ def fetch_station(station_id, date_from, date_to):
     while True:
 
         params = {
-        "datetime_from": date_from,
-        "datetime_to": date_to,
-        "limit": 1000,
-        "page": page
+            "limit": 1000,
+            "page": page
         }
 
         data = get_api_data(sensor_url, params)
