@@ -1,0 +1,2 @@
+station_id,total_hours,flag_inconsistent,flag_spike,flag_stuck,duplicates_removed,negative_or_null_removed
+301,1284,3,1,139,0,0
