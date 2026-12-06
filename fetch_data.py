@@ -39,25 +39,35 @@ DATE_TO = "2026-12-03T00:00:00+05:30"
 
 def get_api_data(url, params=None):
 
-    response = requests.get(
-        url,
-        headers=HEADERS,
-        params=params,
-        timeout=30
-    )
+    for attempt in range(3):
+        response = requests.get(
+            url,
+            headers=HEADERS,
+            params=params,
+            timeout=30
+        )
 
+        if response.status_code == 429:
+            wait_time = 5 * (attempt + 1)
+
+            print(f"Rate limit reached. Retrying in {wait_time} seconds...")
+            time.sleep(wait_time)
+            continue
+
+        response.raise_for_status()
+        time.sleep(0.2)
+
+        return response.json()
+
+# If all 3 attempts returned HTTP 429
     response.raise_for_status()
-
-    time.sleep(0.2)
-
-    return response.json()
 
 
 # --------------------------------------------------
 # 4. MAIN FUNCTION: FETCH ONE STATION
 # --------------------------------------------------
 
-def fetch_station(station_id):
+def fetch_station(station_id, date_from, date_to):
 
     print(f"\nFetching station: {station_id}")
 
@@ -85,9 +95,11 @@ def fetch_station(station_id):
     while True:
 
         params = {
-            "limit": 1000,
-            "page": page
-        }
+    "datetime_from": date_from,
+    "datetime_to": date_to,
+    "limit": 1000,
+    "page": page
+}
 
         data = get_api_data(sensor_url, params)
 
@@ -226,31 +238,23 @@ def fetch_station(station_id):
 
 if __name__ == "__main__":
 
-    df = fetch_station(6980)
+    STATION_ID = 6980
 
-    # Create the output directory if it doesn't exist
+    DATE_FROM = "2026-12-02T00:00:00+05:30"
+    DATE_TO = "2026-12-03T00:00:00+05:30"
+
+    df = fetch_station(
+        STATION_ID,
+        DATE_FROM,
+        DATE_TO
+    )
+
     os.makedirs("data/raw", exist_ok=True)
 
-    # Save CSV
     output_file = "data/raw/noida_sector1_sample.csv"
 
     df.to_csv(output_file, index=False)
 
-    print("\nData collection completed!")
+    print("\nData fetching completed!")
     print("Total records:", len(df))
-    print("CSV saved at:", output_file)
-    print("\n--------------------------------")
-    print("DATA COLLECTION COMPLETED")
-    print("--------------------------------")
-
-    print("Total records:", len(df))
-
-    print("Unique parameters:", df["parameter"].nunique())
-
-    print("\nAvailable parameters:")
-    print(df["parameter"].unique())
-
-    print("\nFirst 5 records:")
-    print(df.head())
-
-    print("\nCSV saved successfully:", output_file)
+    print("Saved to:", output_file)
