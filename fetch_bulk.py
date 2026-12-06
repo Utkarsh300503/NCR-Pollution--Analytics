@@ -13,7 +13,7 @@ DATE_FROM = "2026-10-01T00:00:00+05:30"
 DATE_TO = "2026-12-06T00:00:00+05:30"
 
 # Test only these two stations first
-TEST_STATION_IDS = [6980, 301]
+TEST_STATION_IDS = None
 
 # Parameters we want
 TARGET_PARAMETERS = {"pm25", "pm10"}
@@ -41,14 +41,18 @@ print("Total selected stations:", len(stations))
 # 3. PROCESS EACH TEST STATION
 # --------------------------------------------------
 
-# Filter the selected stations to our two test stations
-test_stations = stations[
-    stations["id"].isin(TEST_STATION_IDS)
-]
+# If TEST_STATION_IDS is None, process all 9 selected stations.
+# Otherwise, process only the specified test stations.
 
-print("\nStations being tested:")
+if TEST_STATION_IDS is None:
+    test_stations = stations.copy()
+else:
+    test_stations = stations[
+        stations["id"].isin(TEST_STATION_IDS)
+    ]
+
+print("\nStations being processed:")
 print(test_stations[["city", "id", "name"]])
-
 
 for _, station in test_stations.iterrows():
 
