@@ -1,0 +1,35 @@
+city,id,name,parameters,first_date,last_date
+Delhi,103,"Income Tax Office, Delhi - CPCB","co, no2, o3, pm10, pm25",2016-11-03T00:00:00+05:30,2018-02-22T09:15:00+05:30
+Delhi,236,"Mandir Marg, Delhi - DPCC","co, no2, o3, pm10, pm25, so2",2016-02-05T20:30:00+05:30,2018-02-22T02:45:00+05:30
+Delhi,2597,US Diplomatic Post: New Delhi,pm25,2016-01-30T06:00:00+05:30,2016-11-09T22:00:00+05:30
+Delhi,5613,"ITO, New Delhi - CPCB","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25, so2, so2",2018-03-09T11:00:00+05:30,2026-12-05T22:30:00+05:30
+Delhi,5634,"Lodhi Road, New Delhi - IMD","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25",2018-03-09T11:00:00+05:30,2026-12-05T22:30:00+05:30
+Delhi,5641,"Mandir Marg, New Delhi - DPCC","co, no2, o3, pm10, pm25, so2",2018-03-09T09:00:00+05:30,2018-05-12T10:00:00+05:30
+Delhi,5754,"Jawaharlal Nehru Stadium, Delhi - DPCC","co, no2, o3, pm10, pm25, so2",2018-04-16T20:00:00+05:30,2018-05-12T12:00:00+05:30
+Delhi,5755,"Major Dhyan Chand National Stadium, Delhi - DPCC","co, no2, o3, pm10, pm25, so2",2018-04-27T04:30:00+05:30,2018-05-12T10:00:00+05:30
+Delhi,6358,"Mandir Marg, New Delhi - DPCC","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25, relativehumidity, so2, so2, temperature, wind_direction, wind_speed",2018-08-10T11:30:00+05:30,2026-12-05T23:00:00+05:30
+Delhi,6929,"Major Dhyan Chand National Stadium, Delhi - DPCC","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25, relativehumidity, so2, so2, temperature, wind_direction, wind_speed",2018-08-10T12:30:00+05:30,2026-12-05T22:45:00+05:30
+Delhi,6957,"Jawaharlal Nehru Stadium, Delhi - DPCC","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25, relativehumidity, so2, so2, temperature, wind_direction, wind_speed",2018-08-10T11:30:00+05:30,2026-12-05T22:45:00+05:30
+Delhi,8118,New Delhi,pm25,2016-11-10T00:30:00+05:30,2026-12-06T20:00:00+05:30
+Delhi,10489,"ITO, Delhi - CPCB","co, no2, o3, pm10, pm25, so2",2020-01-20T13:45:00+05:30,2022-10-31T07:15:00+05:30
+Delhi,11607,"Lodhi Road, Delhi - IITM","co, no2, no2, o3, pm10, pm10, pm25, pm25, relativehumidity, so2, so2, temperature, wind_direction, wind_speed",2020-11-13T17:30:00+05:30,2026-12-05T22:45:00+05:30
+Delhi,3409496,"New Moti Bagh, Delhi - MHUA","co, no, no2, nox, pm25, relativehumidity, temperature, wind_direction, wind_speed",2026-03-10T16:00:00+05:30,2026-06-13T14:45:00+05:30
+Delhi,4712609,Air Check,"pm1, pm25, relativehumidity, temperature, um003",2026-01-28T16:30:00+05:30,2026-12-06T19:30:00+05:30
+Delhi,6254594,"Talkatora Garden, Delhi - DPCC","co, no, no2, nox, o3, pm10, pm25, relativehumidity, so2, temperature, wind_direction, wind_speed",2026-02-27T21:00:00+05:30,2026-12-05T23:00:00+05:30
+Noida,5598,"Sector - 125, Noida, UP - UPPCB","co, no, no2, nox, o3, pm10, pm25, relativehumidity, so2, temperature, wind_direction, wind_speed",2025-02-19T01:45:00+05:30,2026-12-05T22:00:00+05:30
+Noida,6980,"Sector-1, Noida - UPPCB","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25, relativehumidity, so2, so2, temperature, wind_direction, wind_speed",2019-06-28T11:15:00+05:30,2026-12-05T23:00:00+05:30
+Noida,6299494,"Prashant Garden, Khora - UPPCB","co, no, no2, nox, o3, pm10, pm25, relativehumidity, so2, temperature, wind_direction, wind_speed",2026-04-07T18:15:00+05:30,2026-12-05T23:00:00+05:30
+Noida,6551511,"Sector-26, Noida","pm1, pm25, relativehumidity, temperature, um003",2026-10-12T16:30:00+05:30,2026-12-06T19:30:00+05:30
+Noida,6551848,A-Block Sector 51 NOIDA,"pm1, pm25, relativehumidity, temperature, um003",2026-10-29T17:30:00+05:30,2026-12-06T19:30:00+05:30
+Noida,6551894,A-Block Sector 51 NOIDA,"pm1, pm25, relativehumidity, temperature, um003",,
+Noida,6552066,A-Block Sector 51 NOIDA,"pm1, pm25, relativehumidity, temperature, um003",,
+Noida,6552119,A-Block Sector 51 NOIDA,"pm1, pm25, relativehumidity, temperature, um003",,
+Gurugram,301,"Vikas Sadan, Gurugram - HSPCB","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25, relativehumidity, so2, so2, temperature, wind_direction, wind_speed",2016-03-25T13:30:00+05:30,2026-12-05T23:00:00+05:30
+Ghaziabad,10919,"Sanjay Nagar, Ghaziabad - UPPCB","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25, relativehumidity, so2, so2, temperature, wind_direction, wind_speed",2019-04-27T17:30:00+05:30,2026-12-05T23:00:00+05:30
+Ghaziabad,6311324,"Govindpuram, Ghaziabad - UPPCB","co, no, no2, nox, o3, pm10, pm25, relativehumidity, so2, temperature, wind_direction, wind_speed",2026-04-17T18:45:00+05:30,2026-12-05T22:45:00+05:30
+Ghaziabad,6458520,"Wave City, Ghaziabad - UPPCB","co, no, no2, nox, o3, pm10, pm25, relativehumidity, so2, temperature, wind_direction, wind_speed",2026-07-24T16:00:00+05:30,2026-12-05T23:00:00+05:30
+Faridabad,2587,"Sector16A, Faridabad - HSPCB","co, no2, o3, pm10, pm25, so2",2016-03-22T06:15:00+05:30,2018-02-22T08:55:00+05:30
+Faridabad,5617,"Sector- 16A, Faridabad - HSPCB","co, no2, o3, pm10, pm25, so2",2018-03-09T11:30:00+05:30,2022-10-31T07:30:00+05:30
+Faridabad,10820,"Sector 30, Faridabad - HSPCB","co, no, no2, nox, o3, pm10, pm25, relativehumidity, so2, temperature, wind_direction, wind_speed",2025-02-19T01:45:00+05:30,2026-12-05T22:45:00+05:30
+Faridabad,10908,"Sector 11, Faridabad - HSPCB","co, co, no, no2, no2, nox, o3, o3, pm10, pm10, pm25, pm25, relativehumidity, so2, so2, temperature, wind_direction, wind_speed",2020-03-11T14:00:00+05:30,2026-12-05T22:45:00+05:30
+Faridabad,10920,"New Industrial Town, Faridabad - HSPCB","co, no, no2, nox, o3, pm10, pm25, relativehumidity, so2, temperature, wind_direction, wind_speed",2025-02-19T01:45:00+05:30,2026-12-05T22:30:00+05:30
