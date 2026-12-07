@@ -95,6 +95,26 @@ Cleaning decisions are rule-based and logged. Suspicious hours are **flagged, no
 
 Exclusion is applied to the whole station-hour, even when only one pollutant is faulty. This is conservative on purpose.
 
+## Station decision
+
+After applying the cleaning rules and the 16-hour daily rule, I counted valid days per station
+(66 days in the window). The 60% threshold was set before the results were examined.
+
+| Station | City | Valid days | % of 66 | Decision |
+|---|---|---|---|---|
+| Sector 11 | Faridabad | 35 | 53.0% | **Excluded** (below 60%) |
+| ITO | Delhi | 43 | 65.2% | Kept (lowest coverage of those kept) |
+| Vikas Sadan | Gurugram | 48 | 72.7% | Kept |
+| Sector 30 | Faridabad | 50 | 75.8% | Kept |
+| Sector-125 | Noida | 57 | 86.4% | Kept |
+| Mandir Marg | Delhi | 57 | 86.4% | Kept |
+| Sector-1 | Noida | 57 | 86.4% | Kept |
+| Lodhi Road | Delhi | 58 | 87.9% | Kept |
+| Sanjay Nagar | Ghaziabad | 59 | 89.4% | Kept |
+
+Excluded stations are flagged with `in_analysis = 0` in the `stations` table rather than deleted,
+so the raw data stays available. Full record: `data/station_validity.csv`.
+
 ## 5. Data-quality observations
 
 - **Gurugram (Vikas Sadan):** Both PM2.5 and PM10 freeze for exactly the same hours (for example, 18 hours on 7 Oct). Two separate sensors cannot coincide like that, so the fault is likely in the station's logger or data transmission, not in the measurement itself.
