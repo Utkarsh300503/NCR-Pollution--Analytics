@@ -64,7 +64,7 @@ Every sensor has gaps, and the gaps are **missing hours, not blank values**. A n
 
 *Percentages are of the roughly 1,584 hours in the window.*
 
-**Daily average rule:** a day counts only if it has at least 16 valid hours (modelled on a CPCB-style rule; to be confirmed against the official guidance). This rule is applied in SQL.
+**Daily average rule:** A day counts only if it has at least 16 valid hours, following CPCB's National AQI rule, which requires at least 16 hours of data in a 24-hour window to compute a pollutant sub-index (source).
 
 ## 4. Data cleaning (`clean.py`)
 
@@ -130,7 +130,7 @@ Exclusion is applied to the whole station-hour, even when only one pollutant is 
 ```bash
 pip install -r requirements.txt
 ```
-1. Create a `.env` file containing your OpenAQ API key (see `fetch_data.py` for the variable name). It is git-ignored.
+1. Create a `.env` file containing your OpenAQ API key (OPENAQ_API_KEY=your_key). It is git-ignored.
 2. Run in order: `python find_stations.py` → `python fetch_bulk.py` → `python clean.py`
 3. Tests: `pytest tests/` (calls the live API, takes about 30 seconds).
 
