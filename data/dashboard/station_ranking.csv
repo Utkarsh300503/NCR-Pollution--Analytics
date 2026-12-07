@@ -1,0 +1,9 @@
+rnk,station_name,city,valid_days,days_above_60,pct_days_above_60,avg_pm25
+1,"Sector - 125, Noida, UP - UPPCB",Noida,57,53,93.0,98.3
+2,"Mandir Marg, New Delhi - DPCC",Delhi,57,52,91.2,120.9
+3,"ITO, New Delhi - CPCB",Delhi,43,38,88.4,153.6
+4,"Vikas Sadan, Gurugram - HSPCB",Gurugram,48,42,87.5,104.0
+5,"Sanjay Nagar, Ghaziabad - UPPCB",Ghaziabad,59,51,86.4,102.9
+6,"Sector-1, Noida - UPPCB",Noida,57,44,77.2,88.3
+7,"Lodhi Road, New Delhi - IMD",Delhi,58,36,62.1,77.3
+8,"Sector 30, Faridabad - HSPCB",Faridabad,50,25,50.0,70.8

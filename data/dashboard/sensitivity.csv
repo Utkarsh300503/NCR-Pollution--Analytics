@@ -1,0 +1,17 @@
+station_name,day,mean_strict,hours_strict,mean_lenient,hours_lenient
+"ITO, New Delhi - CPCB",2026-11-08,294.4,23,294.4,23
+"Mandir Marg, New Delhi - DPCC",2026-11-08,289.5,24,289.5,24
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-11-08,210.5,15,210.5,15
+"Lodhi Road, New Delhi - IMD",2026-11-08,166.2,23,166.2,23
+"Sector-1, Noida - UPPCB",2026-11-08,165.7,23,195.4,24
+"Vikas Sadan, Gurugram - HSPCB",2026-11-08,164.4,23,164.4,23
+"Sector - 125, Noida, UP - UPPCB",2026-11-08,117.2,16,224.1,19
+"Sector 30, Faridabad - HSPCB",2026-11-08,104.2,23,104.2,23
+"ITO, New Delhi - CPCB",2026-11-09,310.8,6,454.3,8
+"Mandir Marg, New Delhi - DPCC",2026-11-09,252.9,19,252.9,19
+"Sector - 125, Noida, UP - UPPCB",2026-11-09,149.9,21,149.9,21
+"Sanjay Nagar, Ghaziabad - UPPCB",2026-11-09,145.9,22,145.9,22
+"Sector-1, Noida - UPPCB",2026-11-09,136.1,19,272.8,24
+"Vikas Sadan, Gurugram - HSPCB",2026-11-09,131.8,24,131.8,24
+"Sector 30, Faridabad - HSPCB",2026-11-09,123.6,24,123.6,24
+"Lodhi Road, New Delhi - IMD",2026-11-09,90.4,15,252.2,19
