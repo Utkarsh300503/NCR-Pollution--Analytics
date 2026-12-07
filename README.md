@@ -40,7 +40,6 @@ I searched a 5 km radius around five city centres (Delhi, Noida, Gurugram, Ghazi
 | Gurugram | Vikas Sadan – HSPCB | 301 |
 | Ghaziabad | Sanjay Nagar – UPPCB | 10919 |
 | Faridabad | Sector 30 – HSPCB | 10820 |
-| Faridabad | Sector 11 – HSPCB | 10908 |
 
 Gurugram has only one qualifying station within 5 km, so it is represented by a single monitor.
 
@@ -140,7 +139,7 @@ pip install -r requirements.txt
 - [x] Station discovery and selection
 - [x] Hourly data for 9 stations
 - [x] Cleaning rules, quality flags and cleaning log
-- [ ] Load into MySQL (`stations`, `readings_hourly`)
+- [x] Load into MySQL (`stations`, `readings_hourly`)
 - [ ] SQL analysis (daily means with the 16-hour rule, station rankings, rolling averages, month-over-month change, weekday vs weekend)
 - [ ] Dashboard
 - [ ] Findings with numbers
