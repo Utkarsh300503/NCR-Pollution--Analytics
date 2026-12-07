@@ -41,6 +41,7 @@ I searched a 5 km radius around five city centres (Delhi, Noida, Gurugram, Ghazi
 | Ghaziabad | Sanjay Nagar – UPPCB | 10919 |
 | Faridabad | Sector 30 – HSPCB | 10820 |
 
+Nine were selected; Sector 11 was later excluded (see Station decision).
 Gurugram has only one qualifying station within 5 km, so it is represented by a single monitor.
 
 **Duplicate sensors:** Seven stations list two sensors per pollutant. The older sensor IDs return no data in this window, so each station has exactly one active sensor per pollutant. The cleaning script picks the sensor with the most readings, and the chosen IDs are recorded in the cleaning log.
@@ -95,7 +96,7 @@ Cleaning decisions are rule-based and logged. Suspicious hours are **flagged, no
 
 Exclusion is applied to the whole station-hour, even when only one pollutant is faulty. This is conservative on purpose.
 
-## Station decision
+## 5. Station decision
 
 After applying the cleaning rules and the 16-hour daily rule, I counted valid days per station
 (66 days in the window). The 60% threshold was set before the results were examined.
@@ -115,21 +116,22 @@ After applying the cleaning rules and the 16-hour daily rule, I counted valid da
 Excluded stations are flagged with `in_analysis = 0` in the `stations` table rather than deleted,
 so the raw data stays available. Full record: `data/station_validity.csv`.
 
-## 5. Data-quality observations
+## 6. Data-quality observations
 
 - **Gurugram (Vikas Sadan):** Both PM2.5 and PM10 freeze for exactly the same hours (for example, 18 hours on 7 Oct). Two separate sensors cannot coincide like that, so the fault is likely in the station's logger or data transmission, not in the measurement itself.
 - **Faridabad Sector 11:** 31 runs of identical readings (6–18 hours each, 22% of its data). Runs do not start at a fixed time of day, but 68% begin between 18:00 and 01:00. The cause is unknown, so these hours are excluded from averages.
 - **Night of 8–9 Nov:** A sharp PM2.5 and PM10 peak appears at several stations (Sector-1, Sector-125 and Vikas Sadan). It builds and decays over several hours, which is consistent with a real event, so these hours were kept.
 - **Single-reading faults:** Isolated readings such as 774 µg/m³ at Vikas Sadan on 3 Oct, where PM10 is missing and neighbouring hours are far lower, are flagged as unverified.
 
-## 6. Known limitations
+## 7. Known limitations
 
 - A near-flat sensor that drifts slightly (for example Faridabad Sector 30 around 30–31 Oct, PM2.5 near 40) is not caught by the exact-repeat rule.
 - Thresholds (1.2×, 4×, 6 hours) are chosen from the data I inspected, not from a formal calibration. A sensitivity check is planned.
 - Gurugram is represented by one station only.
 - Coverage differs between stations, so city-level comparisons should be read alongside the valid-days count.
+- CPCB excludes PM readings above ~1,000 µg/m³ at source, so very high hours can appear as gaps. Some hours flagged as unverified may therefore be real extreme readings; the impact is reported as a sensitivity check.
 
-## 7. Repository structure
+## 8. Repository structure
 
 ```
 ├── fetch_data.py          # fetch_station(): API client with retry
@@ -144,7 +146,7 @@ so the raw data stays available. Full record: `data/station_validity.csv`.
 └── requirements.txt
 ```
 
-## 8. How to reproduce
+## 9. How to reproduce
 
 ```bash
 pip install -r requirements.txt
