@@ -64,7 +64,7 @@ Every sensor has gaps, and the gaps are **missing hours, not blank values**. A n
 
 *Percentages are of the roughly 1,584 hours in the window.*
 
-**Daily average rule:** A day counts only if it has at least 16 valid hours, following CPCB's National AQI rule, which requires at least 16 hours of data in a 24-hour window to compute a pollutant sub-index (source).
+**Daily average rule:** A day counts only if it has at least 16 valid hours, following CPCB's National AQI rule, which requires at least 16 hours of data in a 24-hour window to compute a pollutant sub-index ([source](https://ies.gov.in/arthapedia/concept/national-air-quality-index)).
 
 ## 4. Data cleaning (`clean.py`)
 
