@@ -1,6 +1,6 @@
 # NCR Air Quality Analytics
 
-An end-to-end analytics pipeline on real PM2.5 and PM10 data from nine regulatory monitoring stations across Delhi NCR (Delhi, Noida, Gurugram, Ghaziabad, Faridabad), covering **1 Oct – 5 Dec 2026**.
+An end-to-end analytics pipeline on real PM2.5 and PM10 data from eight analysed stations across Delhi NCR (Delhi, Noida, Gurugram, Ghaziabad, Faridabad), covering **1 Oct – 5 Dec 2026**.
 
 **Business question:** Where and when is NCR air quality worst, and how much can we trust the sensor data behind that answer?
 

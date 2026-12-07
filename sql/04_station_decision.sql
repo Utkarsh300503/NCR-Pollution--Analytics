@@ -1,5 +1,3 @@
-ALTER TABLE stations ADD COLUMN in_analysis TINYINT(1) NOT NULL DEFAULT 1;
-
 -- Faridabad Sector 11: 53.0% valid days, below the 60% rule
 UPDATE stations SET in_analysis = 0 WHERE station_id = 10908;
 
