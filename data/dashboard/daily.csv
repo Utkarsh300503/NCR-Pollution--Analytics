@@ -319,13 +319,6 @@ station_name,city,day,pm25_mean,valid_hours
 "Sector-1, Noida - UPPCB",Noida,2026-12-03,99.4,22
 "Sector-1, Noida - UPPCB",Noida,2026-12-04,102.4,23
 "Sector-1, Noida - UPPCB",Noida,2026-12-05,117.5,22
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-10-01,35.1,24
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-10-07,33.3,21
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-10-08,31.7,24
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-10-09,31.7,22
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-10-10,34.8,23
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-10-11,32.6,24
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-10-13,35.3,23
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-10-14,37.2,24
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-10-15,41.4,16
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-10-19,30.8,23
@@ -337,8 +330,6 @@ station_name,city,day,pm25_mean,valid_hours
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-10-28,28.8,24
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-10-29,31.1,24
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-10-31,21.2,19
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-11-01,20.0,24
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-11-02,20.0,22
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-04,118.3,16
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-05,135.9,23
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-07,179.8,23
@@ -353,7 +344,6 @@ station_name,city,day,pm25_mean,valid_hours
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-16,81.9,24
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-17,120.8,24
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-18,142.9,24
-"Sector 30, Faridabad - HSPCB",Faridabad,2026-11-19,30.5,24
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-20,57.4,24
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-21,79.5,24
 "Sector 30, Faridabad - HSPCB",Faridabad,2026-11-22,44.4,24

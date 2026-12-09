@@ -5,5 +5,5 @@ rnk,station_name,city,valid_days,days_above_60,pct_days_above_60,avg_pm25
 4,"Vikas Sadan, Gurugram - HSPCB",Gurugram,48,42,87.5,104.0
 5,"Sanjay Nagar, Ghaziabad - UPPCB",Ghaziabad,59,51,86.4,102.9
 6,"Sector-1, Noida - UPPCB",Noida,57,44,77.2,88.3
-7,"Lodhi Road, New Delhi - IMD",Delhi,58,36,62.1,77.3
-8,"Sector 30, Faridabad - HSPCB",Faridabad,50,25,50.0,70.8
+7,"Sector 30, Faridabad - HSPCB",Faridabad,40,25,62.5,80.9
+8,"Lodhi Road, New Delhi - IMD",Delhi,58,36,62.1,77.3
