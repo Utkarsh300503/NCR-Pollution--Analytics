@@ -17,6 +17,7 @@ CREATE TABLE readings_hourly (
     flag_unverified   TINYINT(1) NOT NULL,
     flag_spike        TINYINT(1) NOT NULL,
     flag_stuck        TINYINT(1) NOT NULL,
+    flag_flat TINYINT(1) NOT NULL,
     exclude_from_mean TINYINT(1) NOT NULL,
     PRIMARY KEY (station_id, ts),
     FOREIGN KEY (station_id) REFERENCES stations(station_id)

@@ -28,7 +28,7 @@ h["ts"] = (pd.to_datetime(h["ts"], utc=True)
              .dt.tz_convert("Asia/Kolkata")
              .dt.tz_localize(None))          # MySQL DATETIME stores no timezone
 flags = ["flag_inconsistent", "flag_unverified", "flag_spike",
-         "flag_stuck", "exclude_from_mean"]
+         "flag_stuck", "exclude_from_mean","flag_flat"]
 h[flags] = h[flags].astype(int)
 
 # One transaction: either everything loads or nothing does

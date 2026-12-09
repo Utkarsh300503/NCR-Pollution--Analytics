@@ -147,7 +147,8 @@ ORDER BY hour_of_day;
 -- Q8. SENSITIVITY CHECK: 8-9 Nov, with and without "unverified" hours
 -- Question: does the peak finding depend on my flag_unverified rule?
 -- Strict  = every cleaning flag applied (what the dashboard uses).
--- Lenient = keeps flag_unverified hours (PM2.5 > 300 with PM10 missing).
+-- Lenient = keeps flag_unverified hours (PM2.5 > 300 with PM10 missing),
+--           but still applies the inconsistent, spike, stuck and flat flags.
 -- A large gap between the two means the finding is sensitive to that rule.
 -- ---------------------------------------------------------------------
 SELECT s.station_name,
@@ -155,16 +156,17 @@ SELECT s.station_name,
        ROUND(AVG(CASE WHEN r.exclude_from_mean = 0 THEN r.pm25 END), 1) AS mean_strict,
        COUNT(CASE WHEN r.exclude_from_mean = 0 THEN r.pm25 END)         AS hours_strict,
        ROUND(AVG(CASE WHEN r.flag_inconsistent = 0 AND r.flag_spike = 0
-                       AND r.flag_stuck = 0 THEN r.pm25 END), 1)        AS mean_lenient,
+                       AND r.flag_stuck = 0 AND r.flag_flat = 0
+                      THEN r.pm25 END), 1)                              AS mean_lenient,
        COUNT(CASE WHEN r.flag_inconsistent = 0 AND r.flag_spike = 0
-                   AND r.flag_stuck = 0 THEN r.pm25 END)                AS hours_lenient
+                   AND r.flag_stuck = 0 AND r.flag_flat = 0
+                  THEN r.pm25 END)                                      AS hours_lenient
 FROM readings_hourly r
 JOIN stations s USING (station_id)
 WHERE s.in_analysis = 1
   AND DATE(r.ts) IN ('2026-11-08', '2026-11-09')
 GROUP BY s.station_id, s.station_name, DATE(r.ts)
 ORDER BY day, mean_strict DESC;
-
 
 -- ---------------------------------------------------------------------
 -- Q9. NCR-wide worst days
