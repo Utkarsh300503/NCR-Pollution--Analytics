@@ -209,3 +209,24 @@ pip install -r requirements.txt
 - [x] Dashboard (Tableau Public)
 - [x] Findings with numbers
 - [x] Sensitivity check on the `flag_unverified` rule
+
+## Tableau Dashboard Preview
+
+The interactive dashboard analyzes PM2.5 pollution patterns across Delhi NCR from October to December 2026.
+
+### Average Daily PM2.5 Concentration by City
+![Average Daily PM2.5 by City](data/dashboard/screenshots/city_comparison.png)
+
+### Station PM2.5 Ranking
+![Station PM2.5 Ranking](data/dashboard/screenshots/station_ranking.png)
+
+### High Pollution Days
+![High Pollution Days](data\dashboard\screenshots\Days_with_PM25_above_60.png)
+
+### Sensitivity Analysis
+![Sensitivity Analysis](data/dashboard/screenshots/sensitivity_analysis.png)
+
+### Daily PM2.5 Trend by City
+![Daily PM2.5 Trend](data\dashboard\screenshots\pollution_trend.png)
+
+**Explore the interactive dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/utkarsh.tiwari3651/viz/Ncr-analytics/NCRAirQualityDashboard)
