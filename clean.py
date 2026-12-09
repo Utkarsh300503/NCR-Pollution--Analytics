@@ -296,6 +296,17 @@ def clean_station(station_id):
         | result["flag_stuck"]
     )
 
+
+    # Flat-sensor rule: a day with >= 16 usable PM2.5 hours and an intra-day
+    # standard deviation below 2 ug/m3 means the sensor is flat-lined.
+    usable = result[~result["exclude_from_mean"] & result["pm25"].notna()]
+    day_stats = usable.groupby(usable["ts"].dt.date)["pm25"].agg(["count", "std"])
+    flat_days = day_stats[(day_stats["count"] >= 16) & (day_stats["std"] < 2)].index
+    flag_flat = result["ts"].dt.date.isin(flat_days)
+    result["flag_flat"] = flag_flat
+    result["exclude_from_mean"] = result["exclude_from_mean"] | flag_flat
+
+
     # --------------------------------------------------
     # 9. CLEANING LOG
     # --------------------------------------------------
@@ -314,6 +325,7 @@ def clean_station(station_id):
         "stuck_3plus": stuck_3plus_count,
         "stuck_6plus": stuck_6plus_count,
         "flag_stuck_station_hours": int(flag_stuck.sum()),
+        "flag_flat": int(flag_flat.sum()),
         # Count the union of flags, avoiding double-counting
         # station-hours that have more than one quality flag.
         "excluded_station_hours": int(
