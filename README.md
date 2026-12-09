@@ -6,6 +6,11 @@ An end-to-end analytics pipeline on real PM2.5 and PM10 data from eight analysed
 
 **Live dashboard:** [NCR Air Quality Dashboard (Tableau Public)](https://public.tableau.com/app/profile/utkarsh.tiwari3651/viz/Ncr-analytics/NCRAirQualityDashboard)
 
+
+## Project Architecture
+
+[![Architecture Diagram](https://gitdiagram.com/utkarsh300503/ncr-pollution--analytics/diagram.png)](https://gitdiagram.com/utkarsh300503/ncr-pollution--analytics)
+
 **Pipeline:** OpenAQ API → Python (fetch, clean, flag) → MySQL → SQL analysis → Tableau dashboard
 
 ---
